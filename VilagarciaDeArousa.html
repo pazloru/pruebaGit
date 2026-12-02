@@ -3,9 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="estilos.css">
   <title>Vilagarcía de Arousa</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
@@ -22,59 +26,138 @@
   </nav>
 
   <main>
-    <section id="sobre-vilagarcia">
-      <h2>Sobre la ciudad</h2>
-      <p>
-        Vilagarcía de Arousa está en la provincia de Pontevedra, en Galicia,
-        junto a la ría de Arousa. Su costa, sus paseos y sus zonas verdes la
-        convierten en un buen lugar para disfrutar del aire libre.
-      </p>
+    <section id="sobre-vilagarcia" class="intro">
+      <div class="intro-copy">
+        <h2>Una ciudad entre mar y ría</h2>
+        <p>
+          Vilagarcía de Arousa está en la provincia de Pontevedra, junto a la
+          ría de Arousa. Sus playas, paseos y pueblos marineros invitan a
+          descubrir la costa con calma.
+        </p>
+      </div>
 
-      <figure>
+      <div class="imagen-con-pie foto-principal">
         <img
           src="https://img.lavdg.com/sc/hKUteQ3QMY_-cyxxqKHVwaJKOGQ=/1280x/2025/02/08/00121739017322075346216/Foto/AF9C2F1_132110.jpg"
-          alt="Vista de Vilagarcía de Arousa">
-      </figure>
+          alt="Vista de Vilagarcía de Arousa"
+          >
+      </div>
     </section>
 
-    <section id="lugares">
+    <section id="lugares" class="lugares">
       <h2>Qué visitar</h2>
-      <ul>
-        <li>
-          <strong>La playa de Compostela:</strong> una playa urbana junto al
-          paseo marítimo.
-        </li>
-        <li>
-          <strong>Carril:</strong> un pueblo costero conocido por su puerto
-          y su tradición marisquera.
-        </li>
-        <li>
-          <strong>Cortegada:</strong> una isla situada frente a Carril,
-          en el entorno de la ría de Arousa.
-        </li>
-        <li>
-          <strong>El paseo marítimo:</strong> permite pasear junto a la costa
-          entre Vilagarcía y Carril.
-        </li>
-        <li>
-          <strong>La Zona TIR:</strong> una zona conocida por sus pubs y
-          discotecas, y por acoger festivales y eventos.
-        </li>
-      </ul>
+      <p class="texto-seccion">
+        Playas, paisajes de la ría y lugares para disfrutar tanto de día como
+        de noche.
+      </p>
 
-      <figure>
-        <img
-          src="https://www.pontevedraviva.com/uploads/s1/53/37/54/9/tir.jpeg"
-          alt="Zona TIR de Vilagarcía de Arousa">
-      </figure>
+      <div class="galeria-lugares">
+        <article class="lugar lugar-playa">
+          <div class="imagen-con-pie">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO86vRT86CqGoAwutvQ3BerfB3-NGHCmacBEBo7ry1FQ&amp;s=10"
+              alt="Playa de Compostela"
+              
+            >
+            <p class="pie-foto">Playa de Compostela</p>
+          </div>
+          <p>Una playa urbana para disfrutar del mar y del paseo junto a la costa.</p>
+        </article>
+
+        <article class="lugar lugar-carril">
+          <div class="imagen-con-pie">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWGNaryXBxsZ3DjWOqF7WZQifASiPO675Gv0aUhw5Iyg&amp;s=10"
+              alt="Carril, en Vilagarcía de Arousa"
+              
+            >
+            <p class="pie-foto">Carril</p>
+          </div>
+          <p>Un pueblo costero conocido por su puerto y tradición marisquera.</p>
+        </article>
+
+        <article class="lugar lugar-cortegada">
+          <div class="imagen-con-pie">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSw4GPyhVvJYDnwRxyRvITSfhxIO7VSFNq3V3lM2IOcGi_VtuJPz_Sfzry&amp;s=10"
+              alt="Paisaje de la isla de Cortegada"
+              
+            >
+            <p class="pie-foto">Isla de Cortegada</p>
+          </div>
+          <p>Una isla situada frente a Carril, en el entorno de la ría de Arousa.</p>
+        </article>
+
+        <article class="lugar lugar-paseo">
+          <div class="imagen-con-pie">
+            <img
+              src="https://www.paxinasgalegas.es/imagenes/paseo-maritimo-de-carril-vilagarcia_img639557t0m0w1600h800.jpg"
+              alt="Paseo marítimo entre Vilagarcía y Carril"
+              
+            >
+            <p class="pie-foto">Paseo marítimo</p>
+          </div>
+          <p>Un recorrido junto al mar para caminar y contemplar la ría.</p>
+        </article>
+
+        <article class="lugar lugar-tir">
+          <div class="imagen-con-pie">
+            <img
+              src="https://www.pontevedraviva.com/uploads/s1/53/37/54/9/tir.jpeg"
+              alt="Zona TIR de Vilagarcía de Arousa"
+              
+            >
+            <p class="pie-foto">Zona TIR</p>
+          </div>
+          <p>
+            Una zona conocida por sus pubs, discotecas y donde se organizan la mayoria de festivales
+            y eventos.
+          </p>
+        </article>
+      </div>
     </section>
 
-    <section id="gastronomia">
-      <h2>Gastronomía</h2>
-      <p>
-        En la zona destacan los productos cárnicos y del mar, entre ellos
-        el pulpo y la churrascada.
+    <section id="gastronomia" class="gastronomia">
+      <h2>Sabores de la zona</h2>
+      <p class="texto-seccion">
+        En Vilagarcía y sus alrededores se disfruta de productos del mar y
+        platos tradicionales.
       </p>
+
+      <div class="galeria-comida">
+        <article class="comida">
+          <div class="imagen-con-pie">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQwRmM-MsZDsCOWMheP9gGQYfL9dwlyC1CcDlr-lBCoQ&amp;s=10"
+              alt="Plato de pulpo"
+              
+            >
+            <p class="pie-foto">Pulpo</p>
+          </div>
+        </article>
+
+        <article class="comida">
+          <div class="imagen-con-pie">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT32BxouI6UX_c7Ne3gf4_EWjltMVAohut2OyqoV4xQRw&amp;s=10"
+              alt="Marisco"
+              
+            >
+            <p class="pie-foto">Marisco</p>
+          </div>
+        </article>
+
+        <article class="comida">
+          <div class="imagen-con-pie">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0aapO8_2t7X3DaMZZOgoEvwCRvU86aDE74i1fArpqeA&amp;s=10"
+              alt="Carne a la parrilla"
+              
+            >
+            <p class="pie-foto">Carne a la parrilla</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 </body>
