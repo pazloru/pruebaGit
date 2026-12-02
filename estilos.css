@@ -1,0 +1,15 @@
+div{
+	width:70%;
+	margin: 5em auto;
+	padding: 15px;
+}
+h1{
+	font-family: 'Verdana', sans-serif;
+	text-align: center;
+}
+p {
+	font-family: 'Roboto', sans-serif;
+	font-size: 1.0625rem; /* ~17px */
+	line-height: 1.6;
+	text-align: center;
+	}
